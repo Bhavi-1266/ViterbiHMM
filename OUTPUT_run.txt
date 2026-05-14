@@ -1,0 +1,41 @@
+Query sequence:
+CTTCATGTGAAAGCAGACGTAAGTCA
+Length: 26
+
+Manual path log-probs (+ log(0.1) splice penalty where used in notebook):
+  k1: -43.89740030179307
+  k2: -43.45111319916465
+  k3: -43.944833355027704
+  k4: -42.58225552052512
+  k5: -41.21967768602254
+  k6: -41.713397841885595
+  only_E: -40.98025137355685
+
+viterbi_value_matrix (log, rounded):
+[[   -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf
+     -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf
+     -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf]
+ [ -1.386  -2.878  -4.37   -5.861  -7.353  -8.845 -10.336 -11.828 -13.32
+  -14.811 -16.303 -17.794 -19.286 -20.778 -22.269 -23.761 -25.253 -26.744
+  -28.236 -29.728 -31.219 -32.711 -34.203 -35.694 -37.186 -38.678]
+ [   -inf    -inf    -inf    -inf -11.16     -inf -11.198    -inf -14.182
+  -18.618 -20.11  -21.601 -20.148    -inf -26.076 -24.623 -29.059    -inf
+  -29.098    -inf -35.026 -36.518 -35.065    -inf    -inf -42.484]
+ [   -inf    -inf    -inf    -inf    -inf -12.076 -14.484 -12.115 -14.523
+  -15.098 -16.12  -17.141 -19.549 -21.957 -22.979 -25.387 -25.54  -27.948
+  -30.356 -30.015 -31.036 -32.058 -34.466 -35.487 -37.895 -38.917]
+ [   -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf
+     -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf
+     -inf    -inf    -inf    -inf    -inf    -inf    -inf    -inf]]
+
+viterbi_trace_matrix:
+[[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]
+ [0 0 0 0 1 0 1 0 1 1 1 1 1 0 1 1 1 0 1 0 1 1 1 0 0 1]
+ [0 0 0 0 0 2 3 2 3 2 3 3 3 3 3 3 2 3 3 2 3 3 3 3 3 3]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]]
+
+Best log-probability (with terminal transition to e):
+-41.21967768602254
+Viterbi state path:
+EEEEEEEEEEEEEEEEEE5IIIIIII
